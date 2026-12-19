@@ -2,7 +2,7 @@ name: Sync rrfs-mpas-jedi with upstream
 
 on:
   schedule:
-    - cron: '0 17 * * *'
+    - cron: '17 17 * * *'
       timezone: America/New_York
   workflow_dispatch:
 
