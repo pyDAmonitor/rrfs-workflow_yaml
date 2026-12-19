@@ -33,7 +33,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git remote add upstream https://github.com/NOAA-EMC/rrfs-workflow.git
+          git remote add upstream https://github.com/NOAA-EMC/rrfs2-workflow.git
           git fetch --no-tags upstream "refs/heads/${TARGET_BRANCH}"
           upstream_sha=$(git rev-parse FETCH_HEAD)
 
